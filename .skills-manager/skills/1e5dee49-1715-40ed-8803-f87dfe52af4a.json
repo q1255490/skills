@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e5dee49-1715-40ed-8803-f87dfe52af4a",
+  "path": "modern-web-guidance",
+  "path_key": "modern-web-guidance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "googlechrome/modern-web-guidance/modern-web-guidance",
+    "subpath": "skills\\modern-web-guidance",
+    "branch": null
+  }
+}

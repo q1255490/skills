@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f5ec67b-055c-451e-956d-5f9b25d31814",
+  "path": "graphify",
+  "path_key": "graphify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "graphify-labs/graphify/graphify",
+    "subpath": "graphify",
+    "branch": null
+  }
+}
