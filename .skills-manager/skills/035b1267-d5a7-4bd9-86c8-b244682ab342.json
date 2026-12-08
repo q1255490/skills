@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "035b1267-d5a7-4bd9-86c8-b244682ab342",
+  "path": "modao-proto",
+  "path_key": "modao-proto",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
