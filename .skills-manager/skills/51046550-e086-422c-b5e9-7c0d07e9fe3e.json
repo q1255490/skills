@@ -8,7 +8,7 @@
   "source": {
     "type": "skillssh",
     "ref": "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
-    "subpath": ".claude\\skills\\ui-ux-pro-max",
+    "subpath": ".claude/skills/ui-ux-pro-max",
     "branch": null
   }
 }
